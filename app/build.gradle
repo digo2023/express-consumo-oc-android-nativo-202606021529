@@ -1,0 +1,18 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'org.bymaicon.expressconsumooc'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'org.bymaicon.expressconsumooc'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+    }
+}
+
+dependencies {
+    implementation 'com.tom-roush:pdfbox-android:2.0.27.0'
+    implementation 'androidx.documentfile:documentfile:1.0.1'
+}
